@@ -41,12 +41,33 @@ sen SETTINGS.PY
 SECRET_KEY es para ocultar los valores sencibles
 se cambia la validación o firma del token con SECRET_KEYq esta en settings
  con eso aseguramos los accesos de los tokens
+-----------------------------------------------------------------------------
+-----------------------------------------------------------------------------
+La evaluación
+-----------------------------------------------------------------------------
+la clase de 02-12-2026
+hoy vemos la paginacion
 
 
+primero 137 a 140 muestra solo 5 registros por pagina lo cambiamos a 1
+vamos a admin,py para registras las vistas e importamos los modelos como la segunda prueba
+-vamos a pruebas.http para agregar la ultima peticion GET
 
+creamos pagination,py class PaginationEstandar
+----max page size 50
+- vamos a api.py agregamos pagination class y lo ponemos a pagination estandar ala primera clase
+- http://127.0.0.1:8000/api/v1/categorias/?page_size=1 trae solo un dato del front end
 
+primer y segunda unidad fue fullstack y la ultima es backend por que consume apis
 
+---ahora buscamos y ordenamos por el endpoint
 
+vamos a  api.py en la primera clase agregamos filter backends que busca y ordena 
+campos x donde buscaremos searchfileds nombre y orderingfields nombre y id osea nombre y identificador
+--vamos a pruebas,http.pyhttp://127.0.0.1:8000/api/v1/categorias/?ordering=-1 consulta descendente 
+-PRUEBAS HTTP sirve para realizar consultas precionando send request
+
+todas las caonfigurariones que hicimos solo son para la primera classe que esta en api.py y hacer lo mismo con las demas clases
 
 
 
