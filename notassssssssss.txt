@@ -69,8 +69,13 @@ campos x donde buscaremos searchfileds nombre y orderingfields nombre y id osea 
 
 todas las caonfigurariones que hicimos solo son para la primera classe que esta en api.py y hacer lo mismo con las demas clases
 
-
-
+construir una api que tiene que ver cun una aplicacin gestin de enventos
+gestionar eventos
+contratos es como tiene que estar contruida la api falta cors
+abajo esta la rubrica .... probar con pruebas,http
+aprender next.js,.... frontend enventos solo alterar el endpoint revisarlo pero no modificarlo nmp install... no modifcar el frontend...nosotros solo conectamos los datos... saber responder las preguntas que se nos van a realizar ... aprenderse las etapas de programacion, sobre seguridad__ y todo eso paginacion__ 
+fltros__, busquedas__
+es mas estricta esta evaluacion.. saber muy bien esto priorizar la comunicacion entre las dos lados.... avanzar en registrase e ingresar usuarios 
 
 
 
